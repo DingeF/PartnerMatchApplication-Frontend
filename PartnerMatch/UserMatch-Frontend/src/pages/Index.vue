@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  $END$
+  主页
 </template>
 
 <style scoped>

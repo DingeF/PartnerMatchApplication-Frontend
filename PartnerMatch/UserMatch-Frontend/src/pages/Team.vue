@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  $END$
+  组队
 </template>
 
 <style scoped>
